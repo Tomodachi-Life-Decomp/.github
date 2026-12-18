@@ -17,3 +17,7 @@ Every Repository that is owned by this organization is the decomp for every vers
 
 ### WARNING
 This project does not contain Game Files. For legal reasons, building this decomp requires your own dump of Tomodachi Life.
+
+### Note From The Owner
+"Tomodachi Life is the first ever video game that i ever played. This game has a strong sentimental value to me. Making this decomp is a way to immortalize it and honor it.
+Even if i lack a lot of skill in programmation (i dont know C nor C++), i will make sure that this decomp will a day be finished." -urbanssbu
