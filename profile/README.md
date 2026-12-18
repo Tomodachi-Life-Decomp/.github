@@ -2,8 +2,6 @@
 
 This organization is the main page for the Project
 
-### ⚠️ THE DECOMPILATION DID NOT START YET ⚠️
-
 ### Our Goal
 Our goal is to get an instruction matching decompilation of every newest regional version of Tomodachi Life for the Nintendo 3DS!
 
