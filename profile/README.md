@@ -16,4 +16,4 @@ Every Repository that is owned by this organization is the decomp for every vers
 - **tomodachilife-decomp-kor**: It's the Korean (KOR) version 🇰🇷
 
 ### WARNING
-This project does not contain Game Files, For Legal Reason for this decomp to work on your own machine requires your own dump of your copy of Tomodachi Life.
+This project does not contain Game Files. For Legal Reason, building this decomp requires your own dump of Tomodachi Life.
